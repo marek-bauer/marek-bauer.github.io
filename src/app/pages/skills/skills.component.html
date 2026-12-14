@@ -1,7 +1,7 @@
 <h1 typed-text text="Skills"></h1>
 <search-skills>
   <category title="Programming Languages" [skillLevelFn]="technicalSkill">
-    <ng-template skill name="Haskell" [lvl]="80" 
+    <ng-template skill name="Haskell" [lvl]="85"
       [tags]="[ 'Academic Experience', 'Professional Experience', 'Functional', 
                 'Declarative', 'Full-stack', 'Reliable Systems']">
       <p>
@@ -10,7 +10,9 @@
         joined Standard Chartered Bank. At the bank, we use a custom dialect of
         Haskell called Mu. Although I'm well-versed in Mu, I may be less familiar
         with some of the newer features in standard Haskell, as they are not
-        available in Mu.
+        available in Mu. I have taken ownership of the IMRisk bond risk
+        assessment tool and worked with the Datalytics team to expand its bond
+        ASW calculations in Mu.
       </p>
     </ng-template>
 
@@ -26,14 +28,17 @@
       </p>
     </ng-template>
 
-    <ng-template skill name="Python" [lvl]="65"
+    <ng-template skill name="Python" [lvl]="70"
       [tags]="[ 'Academic Experience', 'Professional Experience', 'Imperative', 
-                'Numpy', 'Machine learning']">
+                'Numpy', 'Machine learning', 'Dataiku', 'Large datasets',
+                'Portfolio benchmarking']">
       <p>
-        Python is my go-to scripting language for both personal and professional
-        projects. Throughout my studies, I leveraged Python to tackle
-        <a href="https://github.com/marek-bauer/Composer-AI"
-        target="_blank">basics machine learning projects</a>. 
+        Python is my go-to scripting language for personal and professional
+        projects. At work, I used Python in a Dataiku portfolio benchmarking
+        project that processed large datasets to compare traders' performance
+        with a Treasury buy-and-hold benchmark. During my studies, I also used
+        Python for <a href="https://github.com/marek-bauer/Composer-AI"
+        target="_blank">basic machine learning projects</a>.
       </p>
     </ng-template>
 
@@ -182,6 +187,16 @@
   </category>
 
   <category title="IT Domains" [skillLevelFn]="technicalSkill">
+    <ng-template skill name="AI-assisted Development" [lvl]="55"
+      [tags]="['Professional Experience', 'AI tools', 'Copilot',
+               'Application development', 'Developer enablement']">
+      <p>
+        I use AI tools as part of application development. I have given talks on
+        using AI effectively and prepared a small Copilot environment for
+        colleagues to use.
+      </p>
+    </ng-template>
+
     <ng-template skill name="Backend Development" [lvl]="80"
       [tags]="[ 'Academic Experience', 'Professional Experience', 'MVC', 'Micro Services'
               , 'Haskell', 'Java', 'PHP', 'REST API', 'CRUD']">
@@ -208,9 +223,10 @@
       </p>
     </ng-template>
 
-    <ng-template skill name="Web Development" [lvl]="70"
+    <ng-template skill name="Web Development" [lvl]="75"
       [tags]="[ 'Academic Experience', 'Professional Experience', 'HTML', 'JavaScript', 'CSS',
-              'WebAssembly', 'Angular', 'JQuery', 'PureScript', 'TypeScript' ]">
+              'WebAssembly', 'Angular', 'JQuery', 'PureScript', 'TypeScript',
+              'Service Bench', 'AI-assisted development', 'Copilot' ]">
       <p>
         Developing web applications is one of my favorite ways to create
         front-end experiences. Throughout my career, I have worked on a variety
@@ -218,6 +234,10 @@
         and the advantage of not requiring installation. While performance can
         sometimes be a challenge, I have addressed this by leveraging
         WebAssembly in my personal projects, significantly improving efficiency.
+        Since Q2 2026, I have also been developing web plugins for Service Bench
+        to support banking operations. I have used AI in application development,
+        given talks on using it effectively, and prepared a small Copilot
+        environment for colleagues.
       </p>
     </ng-template>
 
@@ -275,15 +295,14 @@
       </p>
     </ng-template>
 
-    <ng-template skill name="Cybersecurity" [lvl]="20"
-      [tags]="['Academic Experience', 'Encryption', 'Key Exchange Protocol']"
+    <ng-template skill name="Cybersecurity" [lvl]="25"
+      [tags]="['Academic Experience', 'Professional Experience', 'Encryption',
+               'Key Exchange Protocol', 'Security Matrices', 'Access Control']"
       [aliases]="['Cryptography']">
       <p>
-        Although cybersecurity wasn't my primary focus, I recognized the
-        importance of secure software and completed a cryptography course during
-        my studies. This provided me with a solid grounding in cybersecurity
-        principles, including modern encryption algorithms and key exchange
-        protocols.
+        Alongside studying encryption and key exchange protocols, I have been
+        responsible for implementing security matrices across multiple
+        applications, specifying application access permissions.
       </p>
     </ng-template>
   </category>
@@ -339,16 +358,20 @@
   </category>
 
   <category title="Domain Knowledge" [skillLevelFn]="technicalSkill">
-    <ng-template skill name="Finance" [lvl]="60"
+    <ng-template skill name="Finance" [lvl]="65"
       [tags]="['Academic Experience', 'Professional Experience', 'Markets', 'Options valuations', 
-               'Black-Scholes model']">
+               'Black-Scholes model', 'Bond risk', 'Asset-swap spreads',
+               'Treasury benchmarks', 'Reserve calculations']">
       <p>
         Although I don't have a formal education in finance, I've always been
         fascinated by financial markets, particularly stock market crashes. I
         completed the Quant Scholarship program by Credit Suisse, where I
         learned the basics of the Black-Scholes model and option valuation.
-        After joining Standard Chartered Bank, I continued to intensively study
-        hedging and other financial concepts.
+        At Standard Chartered Bank, I have worked on bond risk assessment and
+        asset-swap spread calculations, portfolio performance benchmarking
+        against Treasuries, and applications for banking operations. I have also
+        continued to deepen my understanding of hedging and financial concepts
+        such as discounting and fixings.
       </p>
     </ng-template>
     <ng-template skill name="Shipments and Logistics" [lvl]="40"
